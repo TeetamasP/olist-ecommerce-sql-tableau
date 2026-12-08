@@ -1,0 +1,12 @@
+# Raw Kaggle CSVs (download from Kaggle link in README)
+data/*.csv
+*.zip
+
+# Intermediate Tableau CSV exports & unpackaged draft workbooks (data is already packaged inside .twbx)
+tableau/*.csv
+tableau/*.twb
+
+# OS / Temp files
+.DS_Store
+Thumbs.db
+*.tmp
